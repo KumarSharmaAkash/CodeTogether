@@ -1,0 +1,21 @@
+{
+  "name": "codeTogether-server",
+  "version": "1.0.0",
+  "description": "codeTogether",
+  "main": "server.js",
+  "type":"module",
+  "scripts": {
+    "dev": "nodemon src/server.js"
+  },
+  "author": "akash sharma",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "pino": "^9.11.0",
+    "ws": "^8.18.3",
+    "y-websocket": "^3.0.0",
+    "yjs": "^13.6.27"
+  }
+}
